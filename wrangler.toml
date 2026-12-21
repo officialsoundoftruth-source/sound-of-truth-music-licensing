@@ -1,0 +1,13 @@
+name = "sound-of-truth-music-licensing"
+compatibility_date = "2024-12-30"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sound-of-truth-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MUSIC_BUCKET"
+bucket_name = "sound-of-truth-music"
