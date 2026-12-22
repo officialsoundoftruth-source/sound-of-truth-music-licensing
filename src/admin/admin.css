@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #10131b; color: #f5f6fa; font-family: Arial, sans-serif; }
+.admin-shell { min-height: 100vh; display: flex; }
+.admin-sidebar { width: 250px; padding: 28px 18px; background: #090c12; display: flex; flex-direction: column; gap: 9px; }
+.admin-brand { font-size: 17px; font-weight: 800; letter-spacing: 1px; margin-bottom: 32px; }
+.admin-brand span { display: block; color: #9da8bb; font-size: 10px; margin-top: 7px; letter-spacing: 2px; }
+.admin-label { color: #7d8ba2; font-size: 10px; letter-spacing: 2px; }
+.admin-sidebar button { background: transparent; border: 0; border-radius: 8px; padding: 13px; color: #c4cada; text-align: left; cursor: pointer; }
+.admin-sidebar button.active, .admin-sidebar button:hover { background: #202b40; color: white; }
+.admin-preview { margin-top: auto; color: #d7ae64; font-size: 10px; letter-spacing: 1px; }
+.admin-main { flex: 1; padding: 38px; max-width: 1200px; }
+.admin-main header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.admin-main small { color: #94a1b5; letter-spacing: 2px; }
+h1 { font-size: 32px; margin: 9px 0 28px; }
+.admin-status { color: #e4bd76; border: 1px solid #6f5934; padding: 8px 12px; border-radius: 20px; font-size: 12px; }
+.admin-welcome, .admin-panel { background: #191f2c; border: 1px solid #30394a; border-radius: 14px; padding: 26px; margin-bottom: 22px; }
+.admin-welcome h2, .admin-panel h2 { margin-top: 0; }
+.admin-welcome p, .admin-panel p { color: #aeb8c9; line-height: 1.6; }
+.admin-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.admin-card { background: #191f2c; color: white; border: 1px solid #30394a; border-radius: 12px; padding: 22px; text-align: left; cursor: pointer; }
+.admin-card:hover { border-color: #d0a85e; }
+.admin-card p { color: #aeb8c9; }
+.admin-card span { color: #e4bd76; font-size: 13px; }
+footer { margin-top: 50px; color: #778398; font-size: 10px; letter-spacing: 1px; }
+@media(max-width:700px) { .admin-shell { display: block; } .admin-sidebar { width: 100%; } .admin-sidebar button { display: inline-block; width: auto; } .admin-main { padding: 20px; } .admin-cards { grid-template-columns: 1fr; } }
