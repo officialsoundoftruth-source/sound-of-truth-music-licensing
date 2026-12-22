@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { AudioLines, ArrowRight, BadgeCheck, Disc3, Film, Headphones, Menu, Mic2, Music2, Search, ShieldCheck, SlidersHorizontal, Sparkles, X } from "lucide-react";
+import { AudioLines, ArrowRight, BadgeCheck, Disc3, Film, Headphones, Menu, Mic2, Search, ShieldCheck, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import type { Track } from "./types";
 
 const demoTracks: Track[] = [
@@ -15,11 +15,7 @@ const categories = [
     { icon: AudioLines, title: "Advertising & Games", copy: "Music for campaigns, brands, games and digital media." }
 ];
 
-export default function App() {const [tracks, setTracks] = useState<Track[]>(demoTracks);
-const [query, setQuery] = useState("");
-
-]  const [menuOpen, setMenuOpen] = useState(false);
-  const [apiStatus, setApiStatus] = useState<"loading" | "online" | "demo">("loading");
+export default function App() {const [tracks, setTracks] = useState<Track[]>(demoTracks);const [query, setQuery] = useState("");const [menuOpen, setMenuOpen] = useState(false); const [apiStatus, setApiStatus] = useState<"loading" | "online" | "demo">("loading");
 
   useEffect(() => {
     fetch("/api/tracks")
